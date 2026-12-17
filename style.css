@@ -1,0 +1,6 @@
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#F3EEDF;color:#1F2A1C;line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:40px 20px}
+header{background:#1F3A24;color:#F3EEDF;padding:18px 20px}
+header a{color:#CEFB00;text-decoration:none;font-weight:700}
+h1{font-size:1.8em;margin-top:0}h2{font-size:1.2em;margin-top:1.6em}
+a{color:#1F5A2E}footer{font-size:.85em;color:#5a5a4a;margin-top:40px}
